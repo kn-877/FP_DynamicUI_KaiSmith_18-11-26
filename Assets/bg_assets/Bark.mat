@@ -31,7 +31,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: 74ff90d23c3e34440bc6c41541112119, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1afc36c6e681a9443a8c29ddc830a8b5, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
