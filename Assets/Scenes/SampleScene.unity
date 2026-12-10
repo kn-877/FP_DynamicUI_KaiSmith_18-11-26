@@ -1551,7 +1551,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: cb971a92b49d6d944bc5990ef7c7a7cc, type: 2}
   m_CullingMode: 0
@@ -1575,7 +1575,7 @@ PlayableDirector:
   m_Enabled: 0
   serializedVersion: 3
   m_PlayableAsset: {fileID: 11400000, guid: ba486e6882c42ac4cb8e55e560f8d0ff, type: 2}
-  m_InitialState: 1
+  m_InitialState: 0
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
   m_InitialTime: 0
@@ -3175,7 +3175,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -967.5778, y: 151}
+  m_AnchoredPosition: {x: -987.5778, y: 151}
   m_SizeDelta: {x: 318, y: 304}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &783494022
@@ -5420,7 +5420,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 129.72217, y: 151}
+  m_AnchoredPosition: {x: 149.7222, y: 151}
   m_SizeDelta: {x: 310, y: 312}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1314658929
@@ -15945,6 +15945,7 @@ GameObject:
   - component: {fileID: 1712990852}
   - component: {fileID: 1712990856}
   - component: {fileID: 1712990855}
+  - component: {fileID: 1712990857}
   m_Layer: 5
   m_Name: newgame_button
   m_TagString: Untagged
@@ -15968,7 +15969,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -757.27783, y: 78}
+  m_AnchoredPosition: {x: -777.2778, y: 78}
   m_SizeDelta: {x: 396, y: 306}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1712990852
@@ -16016,12 +16017,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 7400000, guid: e0e7590f59e81984087916dc48dd9a49, type: 2}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 1
+        m_TargetAssemblyTypeName: UnityEngine.AnimationClip, UnityEngine
+        m_MethodName: set_legacy
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -16096,6 +16097,28 @@ MonoBehaviour:
   _data:
     _json: '{"declarations":{"Kind":"Object","collection":{"$content":[],"$version":"A"},"$version":"A"}}'
     _objectReferences: []
+--- !u!95 &1712990857
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712990850}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1786412312
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16537,7 +16560,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -58.277832, y: 78}
+  m_AnchoredPosition: {x: -38, y: 78}
   m_SizeDelta: {x: 318, y: 317}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1902224271
