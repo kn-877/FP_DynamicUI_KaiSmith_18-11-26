@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1.23
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.63456744, g: 0.7006118, b: 0.8679245, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: f4dc1293c8ceccf42928d1bdaacb49be, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -5798,7 +5798,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -987.5778, y: 151}
+  m_AnchoredPosition: {x: -1027, y: 151}
   m_SizeDelta: {x: 318, y: 304}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &783494022
@@ -9651,7 +9651,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 149.7222, y: 151}
+  m_AnchoredPosition: {x: 189, y: 151}
   m_SizeDelta: {x: 310, y: 312}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1314658929
@@ -21156,7 +21156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -777.2778, y: 78}
+  m_AnchoredPosition: {x: -817, y: 78}
   m_SizeDelta: {x: 396, y: 306}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1712990852
@@ -22617,7 +22617,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -38, y: 78}
+  m_AnchoredPosition: {x: 2, y: 78}
   m_SizeDelta: {x: 318, y: 317}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1902224271
